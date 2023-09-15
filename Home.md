@@ -8,8 +8,9 @@ The wiki serves as a holding ground for any documentation that doesn't natively 
 
 - [Backups](https://github.com/nautobot/nautobot-plugin-golden-config/wiki/Backup-Job-Workflow-Diagram)
 - [Intended](https://github.com/nautobot/nautobot-plugin-golden-config/wiki/Intended-Job-Workflow-Diagram)
-- [Compliance](https://github.com/nautobot/nautobot-plugin-golden-config/wiki/Compliance-Job-Workflow-Diagram)
-- [ConfigPlans](https://github.com/nautobot/nautobot-plugin-golden-config/assets/48843785/3fe3a0db-e668-4030-9d7f-b60052aa398c)
+- [Compliance](https://github.com/nautobot/nautobot-plugin-golden-config/assets/48843785/73e2eaf6-3094-4ff8-b6ff-0a4d0dff18ed)
+- [Config Plans](https://github.com/nautobot/nautobot-plugin-golden-config/assets/48843785/3fe3a0db-e668-4030-9d7f-b60052aa398c)
+- [Config Deployment](https://github.com/nautobot/nautobot-plugin-golden-config/assets/48843785/214ce3d2-2a7e-453b-9aa0-199d6233422e)
 
 
 ### Questions or Comments
